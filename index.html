@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Юбилей — 50 лет</title>
+  <meta name="description" content="Приглашение на юбилей 50 лет — 21 марта 2026 в 17:00" />
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="rotate-overlay" id="rotateOverlay" aria-hidden="true">
+    <div class="rotate-card">
+      <div class="rotate-emoji">📱</div>
+      <div class="rotate-title">Откройте приглашение вертикально</div>
+      <div class="rotate-subtitle">Поверните телефон в портретную ориентацию</div>
+    </div>
+  </div>
+
+  <header class="hero" id="hero">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="badge" data-aos="fade-down" data-aos-duration="600">
+        50 лет • 21 марта • 17:00
+      </div>
+
+      <h1 class="title" data-aos="fade-up" data-aos-duration="700">
+        Юбилей Татьяны
+      </h1>
+
+      <p class="subtitle" data-aos="fade-up" data-aos-delay="120" data-aos-duration="700">
+        Буду рада видеть вас на празднике 🎉
+      </p>
+
+      <div class="timer" data-aos="fade-up" data-aos-delay="220" data-aos-duration="700">
+        <div class="timer-title">До начала осталось</div>
+        <div class="timer-grid" id="timerGrid" aria-live="polite">
+          <div class="t-item"><div class="t-num" id="tDays">—</div><div class="t-lbl">дней</div></div>
+          <div class="t-item"><div class="t-num" id="tHours">—</div><div class="t-lbl">часов</div></div>
+          <div class="t-item"><div class="t-num" id="tMins">—</div><div class="t-lbl">мин</div></div>
+          <div class="t-item"><div class="t-num" id="tSecs">—</div><div class="t-lbl">сек</div></div>
+        </div>
+      </div>
+
+      <a class="cta" href="#rsvp" data-aos="fade-up" data-aos-delay="320" data-aos-duration="700">
+        Подтвердить участие
+      </a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="card" data-aos="fade-up">
+      <h2 class="h2">Где и когда</h2>
+
+      <div class="info-grid">
+        <div class="info">
+          <div class="info-k">Дата</div>
+          <div class="info-v">21 марта 2026</div>
+        </div>
+        <div class="info">
+          <div class="info-k">Время</div>
+          <div class="info-v">17:00</div>
+        </div>
+        <div class="info">
+          <div class="info-k">Место</div>
+          <div class="info-v">Ресторан «Перец», Альметьевск</div>
+        </div>
+        <div class="info">
+          <div class="info-k">Адрес</div>
+          <div class="info-v">ул. 8 Марта, 23а</div>
+        </div>
+      </div>
+
+      <div class="map-wrap" data-aos="fade-up" data-aos-delay="120">
+        <iframe
+          class="map"
+          title="Яндекс.Карты — Перец, Альметьевск"
+          src="https://yandex.ru/map-widget/v1/?text=%D0%A0%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD%20%D0%9F%D0%B5%D1%80%D0%B5%D1%86%2C%20%D0%90%D0%BB%D1%8C%D0%BC%D0%B5%D1%82%D1%8C%D0%B5%D0%B2%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%208%20%D0%9C%D0%B0%D1%80%D1%82%D0%B0%2023%D0%B0&z=16"
+          frameborder="0"
+          allowfullscreen="true"
+        ></iframe>
+      </div>
+
+      <a
+        class="linkbtn"
+        href="https://yandex.ru/maps/?text=%D0%A0%D0%B5%D1%81%D1%82%D0%BE%D1%80%D0%B0%D0%BD%20%D0%9F%D0%B5%D1%80%D0%B5%D1%86%2C%20%D0%90%D0%BB%D1%8C%D0%BC%D0%B5%D1%82%D1%8C%D0%B5%D0%B2%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%208%20%D0%9C%D0%B0%D1%80%D1%82%D0%B0%2023%D0%B0"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-aos="fade-up"
+        data-aos-delay="160"
+      >
+        Открыть в Яндекс.Картах →
+      </a>
+    </section>
+
+    <section class="card" data-aos="fade-up">
+      <h2 class="h2">Небольшая просьба</h2>
+      <p class="p">
+        Друзья, буду рада видеть вас! Обратите внимание: я не хочу, чтобы вы тратились на букеты.
+        Если у вас возникнет желание меня порадовать — буду благодарна за бутылочку сухого красного/белого вина
+        или пару пачек корма для нашего кота (Purina).
+      </p>
+      <div class="small-note" data-aos="fade-up" data-aos-delay="120">
+        Ответить на вопросы анкеты — <b>до 5 марта</b>.
+      </div>
+    </section>
+
+    <section class="card" id="rsvp" data-aos="fade-up">
+      <h2 class="h2">Подтвердите участие</h2>
+
+      <!-- ВАЖНО: сюда подключим отправку (Formspree / Google Script) на следующем шаге -->
+      <form class="form" id="rsvpForm">
+        <label class="field">
+          <span class="field-label">Ваше имя</span>
+          <input class="input" type="text" name="name" autocomplete="name" required />
+        </label>
+
+        <label class="field">
+          <span class="field-label">Вы придёте?</span>
+          <select class="input" name="attendance" required>
+            <option value="" selected disabled>Выберите вариант</option>
+            <option value="Придём">Придём</option>
+            <option value="Не придём">Не придём</option>
+          </select>
+        </label>
+
+        <button class="btn" type="submit">Отправить</button>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="contacts" data-aos="fade-up" data-aos-delay="120">
+        <div class="contacts-title">Контакт ведущего</div>
+        <a class="contacts-phone" href="tel:+79869119936">+7 986 911-99-36</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-line">Ждём вас ❤️</div>
+        <div class="footer-sub">Пожалуйста, откройте приглашение на телефоне вертикально</div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
